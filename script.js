@@ -1,6 +1,6 @@
 // Cole aqui a URL do aplicativo da Web publicado no Google Apps Script.
 const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzPBiRdJPMnCup_ZYxibw3A13VRe_da2mEragOgipoVtWsjKwVZ9Rq-ntHncbJPdouS/exec';
-const QUIZ_URL = quiz-nine-lyart-37.vercel.app('?')[0];
+const QUIZ_URL = 'https://quiz-nine-lyart-37.vercel.app/';
 const VOLUNTEER_URL = 'https://linktr.ee/amaresimplesong';
 
 const categories = [
