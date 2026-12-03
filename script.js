@@ -1,4 +1,4 @@
-node -v// Função da Vercel que grava as respostas no Neon (api/respostas.js).
+// Função da Vercel que grava as respostas no Neon (api/respostas.js).
 const API_URL = '/api/respostas';
 const QUIZ_URL = 'https://quiz-nine-lyart-37.vercel.app/';
 const VOLUNTEER_URL = 'https://linktr.ee/amaresimplesong';
