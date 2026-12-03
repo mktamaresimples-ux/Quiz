@@ -1,0 +1,13 @@
+{
+  "name": "quiz-amar-e-simples",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@neon/config": "^1.14.16",
+    "@neon/env": "^2.1.19",
+    "@neondatabase/serverless": "^1.0.0"
+  },
+  "scripts": {
+    "build": "node --check script.js && node --check api/respostas.js"
+  }
+}
