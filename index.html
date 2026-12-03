@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffdf8">
+  <meta name="description" content="Descubra sua linguagem do amor e como transformá-la em atitude com a Amar é Simples.">
+  <title>Qual é a sua linguagem do amor? | Amar é Simples</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><img src="assets/logo.png" alt="Amar é Simples" class="logo"><span>O amor é uma escolha.</span></header>
+
+    <section id="intro" class="screen active">
+      <div class="intro-copy">
+        <p class="eyebrow">AMAR É UMA ESCOLHA</p>
+        <h1>Qual é a sua <em>linguagem</em> do amor?</h1>
+        <p class="lead">Descubra seu jeito de demonstrar carinho e como transformá-lo em atitude!</p>
+        <button class="primary" id="start">Começar quiz <span>→</span></button>
+        <p class="hint">São apenas 4 perguntas. Antes, vamos conhecer você.</p>
+      </div>
+      <div class="intro-mark" aria-hidden="true"><img src="assets/logo.png" alt=""></div>
+    </section>
+
+    <section id="profile" class="screen">
+      <p class="eyebrow">PRIMEIRO, VAMOS NOS CONHECER</p>
+      <h2>Seus dados de contato</h2>
+      <p class="lead small-lead">Preencha seus dados para que a Amar é Simples possa conhecer quem participou da campanha.</p>
+      <form id="profile-form" novalidate>
+        <label>Nome completo<input id="name" name="name" autocomplete="name" maxlength="100" placeholder="Como podemos te chamar?" required></label>
+        <label>Telefone / WhatsApp<input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="(31) 99999-9999" required></label>
+        <label>Cidade<input id="city" name="city" autocomplete="address-level2" maxlength="80" placeholder="Sua cidade" required></label>
+        <label class="consent"><input id="consent" type="checkbox" required><span>Autorizo a Amar é Simples a armazenar meus dados e respostas para fins de contato sobre voluntariado e acompanhamento da campanha. Sei que posso solicitar a atualização ou exclusão dos meus dados.</span></label>
+        <p class="privacy">Seus dados serão utilizados pela ONG para esta finalidade e não serão exibidos publicamente.</p>
+        <button class="primary" type="submit">Continuar <span>→</span></button>
+      </form>
+      <button class="back-link" id="profile-back">← Voltar</button>
+    </section>
+
+    <section id="quiz" class="screen" aria-live="polite">
+      <div class="quiz-head"><span id="step">PERGUNTA 1 DE 4</span><span id="percent">25%</span></div>
+      <div class="progress"><span id="progress-fill"></span></div>
+      <p class="eyebrow">PENSE COM CARINHO</p>
+      <h2 id="question"></h2>
+      <div id="answers" class="answers"></div>
+      <div class="controls"><button class="back-link" id="previous">← Voltar</button><button class="primary" id="next" disabled>Próxima <span>→</span></button></div>
+    </section>
+
+    <section id="result" class="screen result-screen" aria-live="polite">
+      <p class="eyebrow">SUA LINGUAGEM DO AMOR É</p>
+      <h2 id="result-name"></h2>
+      <img id="result-art" class="result-art" src="" alt="Arte de resultado da sua linguagem do amor">
+      <p class="share-caption">Compartilhe sua descoberta e convide mais pessoas a participar!</p>
+      <div class="result-actions">
+        <button class="primary" id="share">Compartilhar resultado <span>↗</span></button>
+        <a class="secondary" id="volunteer" href="https://linktr.ee/amaresimplesong" target="_blank" rel="noopener">Quero ser voluntário(a) <span>→</span></a>
+      </div>
+      <p id="save-status" class="save-status" role="status"></p>
+      <button class="back-link restart" id="restart">Refazer o quiz</button>
+    </section>
+
+    <footer><span>AMAR É SIMPLES</span><span>O amor é uma escolha.</span></footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

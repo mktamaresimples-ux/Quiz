@@ -1,0 +1,32 @@
+QUIZ AMAR É SIMPLES — CONFIGURAÇÃO
+
+1) PLANILHA E ARMAZENAMENTO
+- Abra a planilha: https://docs.google.com/spreadsheets/d/1ekdgo7EIKsNmqRRJ6-fpUlSKzlYPioTg-UL5nW7xIvI/edit
+- Acesse Extensões > Apps Script.
+- Apague o conteúdo inicial e cole o conteúdo de Code.gs.
+- Salve o projeto.
+- Clique em Implantar > Nova implantação.
+- Selecione Aplicativo da Web.
+- Executar como: Eu.
+- Quem pode acessar: Qualquer pessoa.
+- Clique em Implantar e autorize as permissões solicitadas.
+- Copie a URL do Aplicativo da Web (termina em /exec).
+- Abra script.js e substitua COLE_A_URL_DO_APPS_SCRIPT_AQUI pela URL copiada.
+- Salve e publique novamente o site.
+
+O script cria somente a aba “Respostas do Quiz”, caso ela ainda não exista. As demais abas da planilha não são alteradas. Cada participação registra data/hora, nome, telefone, cidade, as quatro perguntas e respostas, resultado, projeto e confirmação de consentimento.
+
+2) LINK DE VOLUNTARIADO
+O botão está configurado para https://linktr.ee/amaresimplesong. Para alterar, edite VOLUNTEER_URL no início de script.js.
+
+3) PUBLICAÇÃO DO QUIZ
+Envie o conteúdo desta pasta para um serviço de hospedagem estática, como Netlify ou GitHub Pages. O arquivo inicial é index.html. Não abra o HTML diretamente no computador para testar o envio; use o endereço publicado em HTTPS.
+
+4) COMPARTILHAMENTO
+Em celulares/navegadores compatíveis, o botão compartilha a arte final como imagem e inclui o link do quiz. Se o compartilhamento de arquivo não estiver disponível, abre o WhatsApp com o texto e o link. A arte é exibida na tela de resultado em todos os casos.
+
+5) PRIVACIDADE
+O formulário coleta nome, telefone e cidade e só permite continuar após o consentimento. Antes de divulgar, a ONG deve revisar o texto de privacidade, definir quem terá acesso à planilha e por quanto tempo manterá os dados. Restrinja o compartilhamento da planilha às pessoas autorizadas.
+
+IMPORTANTE
+O armazenamento só funcionará depois da implantação do Apps Script e da inclusão da URL /exec em script.js. A confirmação visual no navegador com fetch no-cors não permite validar a resposta do Google; confira uma linha de teste na aba “Respostas do Quiz” antes de divulgar a campanha.
